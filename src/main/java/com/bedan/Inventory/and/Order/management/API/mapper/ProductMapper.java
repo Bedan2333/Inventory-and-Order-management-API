@@ -37,5 +37,6 @@ public class ProductMapper {
         product.setSku(request.getSku());
         product.setDescription(request.getDescription());
         product.setPrice(request.getPrice());
+        product.setQuantityInStock(request.getQuantityInStock());
     }
 }

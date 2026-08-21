@@ -41,7 +41,7 @@ CREATE TABLE IF NOT EXISTS orders (
     CONSTRAINT fk_order_customer  FOREIGN KEY (customer_id) REFERENCES customer (id)
 );
 
-CREATE TABLE IF NOT EXISTS order_item (
+CREATE TABLE IF NOT EXISTS order_items (
     id         INT            NOT NULL AUTO_INCREMENT,
     order_id   INT            NOT NULL,
     product_id INT            NOT NULL,

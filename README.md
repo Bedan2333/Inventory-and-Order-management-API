@@ -1,7 +1,6 @@
 ﻿# Inventory and Order Management REST API
 
-A production-ready Spring Boot REST API for managing products, customers, sales orders, inventory stock levels, and generating business reports.
-
+A Spring Boot REST API for managing products, customers, sales orders, inventory stock levels, and business reports.
 ---
 
 ## 📋 Table of Contents
